@@ -1,0 +1,22 @@
+CREATE TABLE ACCOUNTS (
+    account_id      NUMBER (10, 0),
+    owner_name      VARCHAR2(200) NOT NULL,
+    initial_cash    NUMBER(12,2) NOT NULL,
+    created_at      DATE
+);
+
+ 
+
+CREATE TABLE TRANSACTIONS (
+    txn_id          NUMBER(10, 0),
+    account_id      NUMBER(10, 0),
+    action          VARCHAR2(20),
+    txn_type        VARCHAR2(20),
+    amount          NUMBER(12,2),
+    created_at      DATE
+);
+ 
+1) Seed the tables with 3 rows per table.
+2) Write a query to list out all the transactions sorted by date with newer transaction appearing first.
+3) Write a query to select the total of each account based on type. One balance for Cash and one balance for stock
+4) Write a query that would list the client, the account id with the largest sum of cash
